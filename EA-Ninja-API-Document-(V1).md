@@ -1,0 +1,1 @@
+Thank you for using EA Ninja. This document aims to guide you through our API.
