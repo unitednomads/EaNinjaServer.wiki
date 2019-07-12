@@ -10,7 +10,7 @@ Authorization: Bearer <HEADER>.<PAYLOAD>.<SIGNATURE>
 ```
 
 ### Credentials
-Admin画面から取得できる`ApiAccessKey`と`ApiSecretKey`にを利用します。`ApiSecretKey`は、API経由で送らないでください。
+Admin画面から取得できる`ApiAccessKey`と`ApiSecretKey`を利用します。`ApiSecretKey`は、API経由で送らないでください。
 
 ### Header
 以下の固定値をBASE64エンコードしたものです。
