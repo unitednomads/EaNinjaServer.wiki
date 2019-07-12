@@ -32,7 +32,7 @@ Admin画面から取得できる`ApiAccessKey`と`ApiSecretKey`を利用しま�
 `exp` には、Unixtimeで、このJWTの有効期限を指定してください（**必須: 7日以内**）有効時間が短すぎるトークンは、 `EXPIRY_TOO_FAR` エラーの対象となります。これはリプレイアタックを防ぐためのものです。
 
 ### Signature
-HMAC with SHA-256 (“HS256”)で、以下擬似コードで得られる値をハッシュ化。<SIGNATURE>として挿入してください。
+HMAC with SHA-256 (“HS256”)で、以下擬似コードで得られる値をハッシュ化。`<SIGNATURE>`として挿入してください。
 ```
 base64UrlEncode(header) + "." + base64UrlEncode(payload)
 ```
